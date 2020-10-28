@@ -1,4 +1,4 @@
-# Entry
+> # Entry
 * Map中采用Entry内部类来表示一个映射项，映射项包含key和value，       
 * 每一个键值对也就是一个Entry         
 * Map.Entry里面包含了getKey()和getValue()方法
@@ -13,4 +13,11 @@ Iterator<Map.Entry<Integer,Integer>> it = map.entrySet().iterator();
 # entrySet
 * entrySet是java中的键-值对的集合，Set里面的类型是Map.Entry
 * 一般可以通过map.entrySet得到
-> entrySet实现了Set接口
+*  entrySet实现了Set接口，里面存放的是键值对
+```java
+Set<Map.Entry<String,String>> entryse = map.entrySet();
+ for(Map.Entry<String,String> entry:entryse){
+  entry.getKey();
+  entry.getValue();
+}
+```
