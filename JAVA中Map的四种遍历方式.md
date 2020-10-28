@@ -10,7 +10,7 @@ Iterator<Map.Entry<Integer,Integer>> it = map.entrySet().iterator();
        int value = entry.getValue();
    }
 ```
-# entrySet
+> # entrySet
 * entrySet是java中的键-值对的集合，Set里面的类型是Map.Entry
 * 一般可以通过map.entrySet得到
 *  entrySet实现了Set接口，里面存放的是键值对
@@ -19,5 +19,16 @@ Set<Map.Entry<String,String>> entryse = map.entrySet();
  for(Map.Entry<String,String> entry:entryse){
   entry.getKey();
   entry.getValue();
+}
+```
+> # 四种遍历Map的方式
+```java
+public static void main(String args[]){
+   Map<String,String> map = new HashMap<String,String>();
+   map.put("1","value1");
+   map.put("2","value2")
+   map.put("3","value3")
+
+
 }
 ```
