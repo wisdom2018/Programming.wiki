@@ -10,3 +10,7 @@ Iterator<Map.Entry<Integer,Integer>> it = map.entrySet().iterator();
        int value = entry.getValue();
    }
 ```
+# entrySet
+* entrySet是java中的键-值对的集合，Set里面的类型是Map.Entry
+* 一般可以通过map.entrySet得到
+> entrySet实现了Set接口
